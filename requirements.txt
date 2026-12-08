@@ -23,13 +23,13 @@ attrs==26.1.0
     #   jsonschema
     #   jsonschema-path
     #   referencing
-authlib==1.9.10
+authlib==1.9.11
     # via fastmcp-slim
 backports-tarfile==1.2.0 ; python_full_version < '3.12'
     # via jaraco-context
 beartype==0.23.1
     # via py-key-value-aio
-cachetools==7.3.4
+cachetools==7.3.6
     # via
     #   py-key-value-aio
     #   tox
@@ -55,7 +55,7 @@ colorama==0.4.6
     #   typer
 coverage==7.16.2
     # via fastmcp-test
-cryptography==50.0.2
+cryptography==51.0.1
     # via
     #   authlib
     #   joserfc
@@ -108,7 +108,7 @@ httpx2==2.14.0
     #   mcp
 httpx2-jsfetch==1.0 ; python_full_version >= '3.12' and sys_platform == 'emscripten'
     # via httpx2
-idna==3.20
+idna==3.21
     # via
     #   anyio
     #   email-validator
@@ -157,11 +157,11 @@ more-itertools==11.1.0
     # via
     #   jaraco-classes
     #   jaraco-functools
-ollama==0.6.3
+ollama==0.6.5
     # via fastmcp-test
 openapi-pydantic==0.6.0
     # via fastmcp-slim
-opentelemetry-api==1.45.2
+opentelemetry-api==1.46.1
     # via
     #   fastmcp-slim
     #   mcp
@@ -213,7 +213,7 @@ pyproject-api==1.11.4
     # via tox
 pytest==9.1.1
     # via fastmcp-test
-python-discovery==1.9.7
+python-discovery==1.9.10
     # via
     #   tox
     #   virtualenv
@@ -319,7 +319,7 @@ uncalled-for==0.5.0
     # via fastmcp-slim
 urllib3==2.8.0
     # via requests
-uv==0.13.10
+uv==0.13.13
     # via tox-uv
 uvicorn==0.54.0
     # via
